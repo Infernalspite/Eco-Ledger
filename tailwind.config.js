@@ -1,0 +1,60 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        forest: {
+          50: '#f2f7f3',
+          100: '#dfebe2',
+          200: '#bcd6c4',
+          300: '#8fb89d',
+          400: '#5d9572',
+          500: '#3d7a55',
+          600: '#2c5f42',
+          700: '#234b34',
+          800: '#1c3a29',
+          900: '#142b20',
+          950: '#0a1a13',
+        },
+        slate: {
+          50: '#f6f7f9',
+          100: '#eceef2',
+          200: '#d5dae2',
+          300: '#b0b9c8',
+          400: '#8593a8',
+          500: '#64748b',
+          600: '#4d5a6e',
+          700: '#3e4858',
+          800: '#333b48',
+          900: '#2b313b',
+          950: '#1a1f26',
+        },
+        clay: {
+          50: '#fbf6f0',
+          100: '#f5e8d8',
+          200: '#e9cfac',
+          300: '#dab07d',
+          400: '#c98e54',
+          500: '#b87340',
+          600: '#9c5c34',
+          700: '#7d482b',
+          800: '#633c27',
+          900: '#523322',
+          950: '#2c1a10',
+        },
+        cream: '#faf8f4',
+        paper: '#f4f1ea',
+      },
+      fontFamily: {
+        serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      boxShadow: {
+        ledger: '0 1px 3px rgba(28, 58, 41, 0.08), 0 1px 2px rgba(28, 58, 41, 0.06)',
+        ledgerMd: '0 4px 12px rgba(28, 58, 41, 0.08), 0 2px 4px rgba(28, 58, 41, 0.04)',
+      },
+    },
+  },
+  plugins: [],
+};
